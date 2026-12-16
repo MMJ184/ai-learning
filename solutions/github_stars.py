@@ -1,4 +1,4 @@
-"""Night 6 solution: print how many GitHub stars a few AI projects have.
+"""Day 6 solution: print how many GitHub stars a few AI projects have.
 
     uv run python solutions/github_stars.py
 """

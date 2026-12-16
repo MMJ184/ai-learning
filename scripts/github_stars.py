@@ -1,4 +1,4 @@
-"""Night 6: print how many GitHub stars a few AI projects have.
+"""Day 6: print how many GitHub stars a few AI projects have.
 
 First run `uv add tqdm` in the terminal. Then finish the two TODOs and run:
     uv run python scripts/github_stars.py

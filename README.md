@@ -1,7 +1,9 @@
 # AI learning: month 1
 
-My nightly AI practice, 9:00–11:00 PM IST, from 23 November to 20 December 2026: Python, NumPy and pandas,
-the math behind machine learning, and scikit-learn.
+My AI practice, twice a day (9:30–10:30 AM and 9:00–10:00 PM IST), from 17 December 2026 to 13 January 2027:
+Python, NumPy and pandas, the math behind machine learning, and scikit-learn.
+
+The day-by-day plan with a checklist is in [PLAN.md](PLAN.md).
 
 Study guide with every night's lesson: [AI Learning Plan](https://claude.ai/artifact/5MJxvaW9sNxjp7rjmPWuCu)
 
@@ -12,16 +14,21 @@ Study guide with every night's lesson: [AI Learning Plan](https://claude.ai/arti
 | `notebooks/` | One practice notebook per week. Run each exercise cell; its checks print ✅ Correct when it works. |
 | `solutions/` | Worked answers. Open only after 20 minutes of being stuck. |
 | `data/` | `penguins.csv`, `tips.csv` and `titanic.csv`, used all month. |
-| `scripts/` | Small Python scripts, starting with `github_stars.py` on Night 6. |
-| `check_setup.py` | Night 1 check that Python, the libraries and the data are ready. |
+| `scripts/` | Small Python scripts, starting with `github_stars.py` on Day 6. |
+| `check_setup.py` | Day 1 check that Python, the libraries and the data are ready. |
 | `notes.md` | Three lines of notes each night. |
 
-## Every night
+## Every day
 
+**Morning, 9:30–10:30 AM: learn**
 1. `git pull` (in case you worked on the other laptop)
-2. Learn for 50 minutes from the study guide, break for 10, then practice for 50 minutes in the week's notebook
-3. Write three lines in `notes.md`
-4. `git add .`, `git commit -m "Night N: topic"`, `git push`
+2. Read the day's lesson in the study guide and watch its video
+3. Try the lesson's small examples in a scratch cell
+
+**Night, 9:00–10:00 PM: practice**
+1. Do the day's exercises in the week's notebook until every check prints ✅
+2. Write three lines in `notes.md` and tick the day in `PLAN.md`
+3. `git add .`, `git commit -m "Day N: topic"`, `git push`
 
 ## Commands
 
@@ -36,7 +43,7 @@ In VS Code, pick the `.venv` kernel (Python 3.13) at the top right of a notebook
 
 ## Month 1 results
 
-Paste your Night 28 results table here.
+Paste your Day 28 results table here.
 
 ## Data sources
 

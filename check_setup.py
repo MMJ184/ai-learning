@@ -1,4 +1,4 @@
-"""Night 1 check: confirms Python, the libraries and the datasets are ready.
+"""Day 1 check: confirms Python, the libraries and the datasets are ready.
 
 Run it from the project folder:  uv run python check_setup.py
 """
